@@ -1,11 +1,31 @@
-import React from "react"
+"use client"
+import AppAreaChart from "@/components/AppAreaChart";
+import AppBarChart from "@/components/ui/AppBarChart";
+import AppPieChart from "@/components/AppPieChart";
+import CardList from "@/components/CardList";
+import TodoList from "@/components/TodoList";
 
- function chaiPage() {
+const Homepage = () => {
   return (
-    <main className="h-full flex justify-center items-center  flex-col">
-    <div>chaiPage</div>
-    <button className="px-6 py-2 bg-blue-500 rounded my-3 hover:bg-blue-700">Taste my chai</button>
-    </main>
-  )
-}
-export default chaiPage
+    <div className="grid grid-cols-1 lg:grid-cols-2 2xl:grid-cols-4 gap-4">
+      <div className="bg-primary-foreground p-4 rounded-lg lg:col-span-2 xl:col-span-1 2xl:col-span-2">
+        <AppBarChart />
+      </div>
+      <div className="bg-primary-foreground p-4 rounded-lg">
+        <CardList title="Latest Transactions" />
+      </div>
+      <div className="bg-primary-foreground p-4 rounded-lg">
+        <AppPieChart />
+      </div>
+      <div className="bg-primary-foreground p-4 rounded-lg"><TodoList/></div>
+      <div className="bg-primary-foreground p-4 rounded-lg lg:col-span-2 xl:col-span-1 2xl:col-span-2">
+        <AppAreaChart />
+      </div>
+      <div className="bg-primary-foreground p-4 rounded-lg">
+        <CardList title="Popular Content" />
+      </div>
+    </div>
+  );
+};
+
+export default Homepage;

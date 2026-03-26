@@ -41,9 +41,9 @@ const AppPieChart = ()=>{
     const totalVisitors =chartData.reduce((acc, curr) => acc + curr.visitors, 0)
     return(
         <div className="">
-            <h1 className="text-lg font-medium mb-10">Browser usage </h1>
+            <h1 className="text-lg text-red-600 font-medium mb-10">Browser usage </h1>
             <ChartContainer config={chartConfig} className="mx-auto aspect-square max-h-70">
-               <PieChart>
+               <PieChart>page
             <ChartTooltip
               cursor={false}
               content={<ChartTooltipContent hideLabel />}
